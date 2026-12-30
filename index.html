@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>George | Full-Stack Developer and ICT Support</title>
+<meta name="description" content="Full-stack developer and ICT and ERP Support Officer in Nairobi.">
+<style>
+/* ===== Colours ===== */
+:root{--bg:#f7f8f6;--card:#fff;--text:#17211d;--muted:#56635d;--accent:#0f6b52;--line:#dde3df}
+@media (prefers-color-scheme:dark){:root{--bg:#101513;--card:#18201d;--text:#e8eeeb;--muted:#a3b0aa;--accent:#5fd0ad;--line:#2a3531}}
+/* ===== Layout ===== */
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font:17px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif}
+.wrap{max-width:820px;margin:auto;padding:0 20px}
+nav{display:flex;flex-wrap:wrap;gap:18px;padding-top:20px}
+a{color:var(--accent)}
+header{padding:56px 0 40px}
+h1{font-size:clamp(2rem,6vw,3.1rem);line-height:1.15;margin:8px 0 16px}
+h2{font-size:1.45rem;margin:40px 0 16px}
+h3{font-size:1.15rem;margin-bottom:6px}
+.role{color:var(--accent);font-weight:600}
+.muted{color:var(--muted)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:22px;margin-bottom:16px}
+.card p+p,.card ul{margin-top:10px}
+ul{padding-left:20px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin-top:14px}
+.tags li{border:1px solid var(--line);border-radius:99px;padding:2px 12px;font-size:.85rem}
+.button{display:inline-block;margin-top:22px;background:var(--accent);color:var(--bg);padding:10px 20px;border-radius:8px;text-decoration:none;font-weight:600}
+footer{padding:32px 0 48px;color:var(--muted);font-size:.9rem}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<nav aria-label="Sections">
+  <a href="#projects">Projects</a>
+  <a href="#experience">Experience</a>
+  <a href="#skills">Skills</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<!-- ===== Intro ===== -->
+<header>
+  <p class="role">Full-stack developer · ICT &amp; ERP Support · Nairobi, Kenya</p>
+  <h1>Hi, I'm George. I build and support practical tools for real teams.</h1>
+  <p class="muted">I work across development and support, from databases and deployment to everyday ICT problems.</p>
+  <a class="button" href="#projects">See my work</a>
+</header>
+
+<main>
+<!-- ===== Projects ===== -->
+<section id="projects">
+  <h2>Projects</h2>
+
+  <article class="card">
+    <h3>CareSnap: care activity photo sharing</h3>
+    <p class="muted">Primary builder · Havilah Care Limited</p>
+    <p><strong>Need:</strong> a controlled way to share photos of care activities, designed around UK GDPR.</p>
+    <p><strong>What I did:</strong></p>
+    <ul>
+      <li>Designed the database schema and row-level security policies</li>
+      <li>Built invite-only sign-in and role-based access, from caregiver to system administrator</li>
+      <li>Wrote and deployed server functions and email integration</li>
+      <li>Built the frontend and set up hosting and custom domains</li>
+    </ul>
+    <ul class="tags"><li>React</li><li>Vite</li><li>Supabase</li><li>Vercel</li><li>Resend</li></ul>
+  </article>
+
+  <article class="card">
+    <h3>Desk phone on 3CX</h3>
+    <p>Got a Panasonic KX-TS500MXB analogue desk phone working with the 3CX phone system over the internet.</p>
+    <ul class="tags"><li>3CX</li><li>VoIP</li><li>Networking</li></ul>
+  </article>
+</section>
+
+<!-- ===== Experience ===== -->
+<section id="experience">
+  <h2>Experience</h2>
+  <article class="card">
+    <h3>ICT &amp; ERP Support Officer</h3>
+    <p class="muted">Vaghjiyani Enterprises Limited, engineering and civil construction · 2026 to present</p>
+    <p>ICT and ERP support, including monthly departmental reporting and compiling an IT asset survey across sites.</p>
+  </article>
+  <article class="card">
+    <h3>Full-Stack Developer</h3>
+    <p class="muted">Havilah Care Limited</p>
+    <p>Frontend, database, authentication, deployment and infrastructure, using AI-assisted development.</p>
+  </article>
+</section>
+
+<!-- ===== Skills ===== -->
+<section id="skills">
+  <h2>Skills</h2>
+  <div class="card">
+    <p><strong>Build:</strong> React, Vite, Supabase, database design, access control</p>
+    <p><strong>Deploy:</strong> Vercel, GitHub Pages, DNS, custom domains</p>
+    <p><strong>Support:</strong> ICT and ERP support, 3CX telephony, reporting</p>
+  </div>
+</section>
+
+<!-- ===== Contact ===== -->
+<section id="contact">
+  <h2>Contact</h2>
+  <div class="card">
+    <p>GitHub: <a href="https://github.com/1805George">github.com/1805George</a></p>
+    <!-- Add your email and LinkedIn here -->
+  </div>
+</section>
+</main>
+
+<footer>© 2026 George</footer>
+</div>
+</body>
+</html>
